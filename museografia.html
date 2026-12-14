@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Museografía digital · Ashly Ortiz</title>
+<meta name="description" content="Museografía digital: proyectos de Ashly Ortiz.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <a class="marca" href="index.html#portada">Ashly Ortiz</a>
+  <button id="menu" aria-expanded="false" aria-controls="enlaces">☰ Menú</button>
+  <div id="enlaces"><a href="index.html#hola">Hola</a><a href="index.html#interactivos">Interactivos</a><a href="index.html#museo">Museo</a><a href="index.html#diseno">Diseño</a><a href="index.html#ilustracion">Ilustración</a><a href="index.html#contacto">Contacto</a></div>
+</nav>
+<canvas id="trazos" aria-hidden="true"></canvas>
+<div id="crayones">
+  <button id="dibujar" aria-pressed="false" aria-label="Rayar la página">✏️<span class="solo-pc"> Rayar la página</span></button>
+  <span id="paleta" hidden></span>
+  <button id="borrar" hidden>Borrar</button>
+</div>
+<main>
+<section>
+  <p><a class="boton" href="index.html#museo">← Regresar</a></p>
+  <h1><img src="img/t-museo.webp" alt="Museografía digital"></h1>
+  <div class="ventanas" data-cat="museo"></div>
+  <p class="mas"><a class="boton" href="index.html#museo">← Regresar al inicio</a></p>
+</section>
+</main>
+<dialog id="visor">
+  <button id="cerrar" aria-label="Cerrar">✕</button>
+  <button id="antes" aria-label="Anterior">‹</button>
+  <button id="despues" aria-label="Siguiente">›</button>
+  <div id="medio"></div>
+  <p id="pie"></p>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
