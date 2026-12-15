@@ -1,32 +1,33 @@
-/* ====== TUS PROYECTOS: edita aquí ======
+/* 
 texto: la explicación de cada proyecto (entre comillas simples).
-video: enlace de YouTube o Vimeo (opcional).
-   Los primeros 2 de cada lista son los que salen en la página principal. */
+video: enlace.
+Los primeros 2 de cada lista son los que salen en la página principal.
+   */
 const PROYECTOS = {
     interactivos: [
-        { img: 'haiku', titulo: 'Haiku generativo', texto: 'Programa desarrollado con Touchdesigner y Python, cambia haikus de manera aleatoria con un botón.', video: 'https://youtu.be/SaaFmscImV4' },
-        { img: 'sonorov', titulo: 'Dispositivo sonoro interactivo (con visuales)', texto: 'Prgroma desarrollado en Touchdesigner, Arduino IDE y VCV Rack, microcontrolador programado para reaccionar al audio, encender luces de la tarjeta y mandar señal de video para generar visuales.', video: 'https://youtube.com/shorts/8d6Rp5gRE-k' },
+        { img: 'haiku', titulo: 'Haiku generativo', texto: 'Programa desarrollado con Touchdesigner y Python que cambia haikus de manera aleatoria con un botón.', video: 'https://youtu.be/SaaFmscImV4' },
+        { img: 'sonorov', titulo: 'Dispositivo sonoro interactivo (con visuales)', texto: 'Programa desarrollado en Touchdesigner, Arduino IDE y VCV Rack. Microcontrolador programado para reaccionar al audio, encender los leds integrados de la tarjeta y mandar una señal de video para generar visuales.', video: 'https://youtube.com/shorts/8d6Rp5gRE-k' },
         { img: 'chihiro', titulo: 'Test nube de partículas Chihiro', texto: 'Programa desarrollado en Touchdesigner con un sistema de partículas reactivas con modelos 3d.', video: 'https://youtu.be/91Ws9R5UsWg' },
-        { img: 'part1', titulo: 'Nube de partículas audioreactivo 1', texto: 'Sistema de particulas audoreactivas desarrolladas en Touchdesigner, con animación de cámara.', video: 'https://youtube.com/shorts/pzWyr_HH3is' },
-        { img: 'part2', titulo: 'Nube de partículas audioreactivo 2', texto: 'Sistema de particulas audoreactivas desarrolladas en Touchdesigner.', video: 'https://youtube.com/shorts/E1TIhQNth48' },
-        { img: 'fluido', titulo: 'Fluido interactivo', texto: 'Programa desarrollada en Touchdseginer y Python, interactivo a gestos de mano con sensor de captura de movimiento.', video: 'https://youtu.be/5kEmn_5spuQ' },
-        { img: 'blob', titulo: 'Prueba blob audioreactivo', texto: 'Programa de visual audioreactivo desarrollado en Touchdesigner, a base de un video que se modifica con frecuencias del audio.', video: 'https://youtu.be/J6_Fo2sZYvo' },
-        { img: 'nubes', titulo: 'Nubes audioreactivas', texto: 'Programa de visual audioreactivo desarrollado en Touchdesigner, a base de un video que reacciona a frecuencias del audio.', video: 'https://youtu.be/7dyjQR9cRDg' },
-        { img: 'naturaleza', titulo: 'Instalación "Naturaleza Interactiva"', texto: 'Instalación interactiva programada con Touchdesigner, consiste de un videomapping con sistema de particulas que reaccionan a la interacción de visitantes con un sensor de captura de movimiento.', video: 'https://youtu.be/FJvMU1fydpc' },
-        { img: 'lego', titulo: 'Visual generativo de lego con cámara', texto: 'Programa desarrollado con Touchdesigner, visual generativo con estetica de LEGO con resolucion adapatable.', video: 'https://youtube.com/shorts/U1UHfVXYYZc' },
+        { img: 'part1', titulo: 'Nube de partículas audioreactivo 1', texto: 'Sistema de partículas audio-reactivas desarrollado en Touchdesigner, con animación de cámara.', video: 'https://youtube.com/shorts/pzWyr_HH3is' },
+        { img: 'part2', titulo: 'Nube de partículas audioreactivo 2', texto: 'Sistema de partículas audio-reactivas desarrollado en Touchdesigner.', video: 'https://youtube.com/shorts/E1TIhQNth48' },
+        { img: 'fluido', titulo: 'Fluido interactivo', texto: 'Programa desarrollado en Touchdseginer y Python, interactivo con gestos de la mano mediante un sensor de captura de movimiento.', video: 'https://youtu.be/5kEmn_5spuQ' },
+        { img: 'blob', titulo: 'Prueba blob audioreactivo', texto: 'Visual audio-reactivo desarrollado en Touchdesigner a partir de un video que se modifica con las frecuencias del audio.', video: 'https://youtu.be/J6_Fo2sZYvo' },
+        { img: 'nubes', titulo: 'Nubes audioreactivas', texto: 'Visual audio-reactivo desarrollado en Touchdesigner a partir de un video que reacciona a las frecuencias del audio.', video: 'https://youtu.be/7dyjQR9cRDg' },
+        { img: 'naturaleza', titulo: 'Instalación "Naturaleza Interactiva"', texto: 'Instalación interactiva programada con Touchdesigner. Consiste en un videomapping con un sistema de partículas que reaccionan a la interacción de los visitantes mediante un sensor de captura de movimiento.', video: 'https://youtu.be/FJvMU1fydpc' },
+        { img: 'lego', titulo: 'Visual generativo de lego con cámara', texto: 'Programa desarrollado con Touchdesigner, visual generativo con estética de LEGO y resolución adapatable.', video: 'https://youtube.com/shorts/U1UHfVXYYZc' },
         { img: 'filtro', titulo: 'Filtro Meta Spark', texto: 'Desarrollo de filtro compatible con Meta Spark, con tracker de rostro y animaciones incluidas. ', video: 'https://youtube.com/shorts/Jx9JbkkfCo4' },
-        { img: 'sonoro', titulo: 'Dispositivo sonoro interactivo', texto: 'Microcontrolador programado con Arduion IDE y VCV Rack, el dispositivo reacciona al microfono encendiendo leds de la tarjeta y mandando señal de audio al programa.', video: 'https://youtube.com/shorts/AQg0luy9us8' },
-        { img: 'trace', titulo: 'Trace line test', texto: 'Programa desarrollado en Touchdesigner, captura de video con visuales generativos.', video: 'https://youtu.be/PCpyb3YZJXU' },
+        { img: 'sonoro', titulo: 'Dispositivo sonoro interactivo', texto: 'Microcontrolador programado con Arduion IDE y VCV Rack. El dispositivo reacciona al micrófono, encendiendo los leds integrados de la tarjeta y mandando una señal de audio al programa.', video: 'https://youtube.com/shorts/AQg0luy9us8' },
+        { img: 'trace', titulo: 'Trace line test', texto: 'Programa desarrollado en Touchdesigner que captura video y genera visuales generativos en tiempo real.', video: 'https://youtu.be/PCpyb3YZJXU' },
     ],
     museo: [
-        { titulo: 'Montaje de exposición', color: 'naranja', texto: 'Modelado y render de propuesta museografica para montaje y un prototipo de pieza.', fotos: [{ img: 'montaje', titulo: 'Conceptualización del montaje' }, { img: 'prototipo', titulo: 'Prototipo de una pieza' }] },
-        { titulo: 'Diseño para escaparate', color: 'rojo', texto: 'Diseño y montaje fotografico para el posterior corte/instalación del vinil para exposición.', fotos: [{ img: 'escaparate', titulo: 'Fotomontaje' }, { img: 'vinil', titulo: 'Vinil instalado' }] },
-        { titulo: 'Interfaz de exhibición', color: 'naranja', texto: 'Diseño de interface con tematica de día de muertos para exhibición de museo con un escaner interactivo.', fotos: [{ img: 'calaveritas', titulo: 'Calaveritas de azúcar' }, { img: 'dibujo', titulo: 'Dale vida a tu dibujo' }] },
+        { titulo: 'Montaje de exposición', color: 'naranja', texto: 'Modelado y renderizado de propuesta museográfica para montaje y un prototipo de pieza.', fotos: [{ img: 'montaje', titulo: 'Conceptualización del montaje' }, { img: 'prototipo', titulo: 'Prototipo de una pieza' }] },
+        { titulo: 'Diseño para escaparate', color: 'rojo', texto: 'Diseño y montaje fotográfico para el posterior corte e instalación del vinil para una exposición.', fotos: [{ img: 'escaparate', titulo: 'Fotomontaje' }, { img: 'vinil', titulo: 'Vinil instalado' }] },
+        { titulo: 'Interfaz de exhibición', color: 'naranja', texto: 'Diseño de interfaz con temática de Día de Muertos para una exhibición de museo, con un escáner interactivo.', fotos: [{ img: 'calaveritas', titulo: 'Calaveritas de azúcar' }, { img: 'dibujo', titulo: 'Dale vida a tu dibujo' }] },
     ],
     diseno: [
-        { titulo: 'Vinil para escaparate de teatro', color: 'naranja', texto: 'Diseño, corte e intalación de vinil para escaparate de un museo.', fotos: [{ img: 'teatro', titulo: 'Conceptualización' }, { img: 'teatro2', titulo: 'En ejecución' }] },
-        { titulo: '"Cartas de poder"', color: 'rojo', texto: 'Diseño e impresión de cartas para actividad didactica de un museo.', fotos: [{ img: 'cartas', titulo: 'Conceptualización' }, { img: 'cartas2', titulo: 'En ejecución' }] },
-        { titulo: '"Buscadores del polen"', color: 'verde', texto: 'Diseño e impresión de cartas para actividad didactica de un museo.', fotos: [{ img: 'polen', titulo: 'Tablero y cartas' }, { img: 'polen2', titulo: 'En ejecución' }] },
+        { titulo: 'Vinil para escaparate de teatro', color: 'naranja', texto: 'Diseño, corte e intalación de vinil para el escaparate de un museo.', fotos: [{ img: 'teatro', titulo: 'Conceptualización' }, { img: 'teatro2', titulo: 'En ejecución' }] },
+        { titulo: '"Cartas de poder"', color: 'rojo', texto: 'Diseño e impresión de cartas para una actividad didáctica de un museo.', fotos: [{ img: 'cartas', titulo: 'Conceptualización' }, { img: 'cartas2', titulo: 'En ejecución' }] },
+        { titulo: '"Buscadores del polen"', color: 'verde', texto: 'Diseño e impresión de cartas para una actividad didáctica de un museo.', fotos: [{ img: 'polen', titulo: 'Tablero y cartas' }, { img: 'polen2', titulo: 'En ejecución' }] },
     ],
     ilustracion: [
         { img: 'tor1', titulo: 'Ilustración digital', texto: '' },
@@ -44,7 +45,7 @@ const PROYECTOS = {
     ]
 };
 
-/* ====== Galerías y ventanas ====== */
+/* Galerías y ventanas  */
 const $ = s => document.querySelector(s);
 const src = n => (window.IMGS && IMGS[n]) || `img/${n}.webp`;
 const COLORES = ['verde', 'naranja', 'azul', 'rojo', 'amarillo'];
@@ -95,7 +96,7 @@ function arrastrable(v){
   barra.ondblclick = () => {x=y=0; v.style.transform='';};
 }
 
-/* ====== Visor ====== */
+/*  Videos  */
 function embed(url){
   const yt = url.match(/(?:youtu\.be\/|v=|shorts\/)([\w-]{11})/);
   if(yt) return `https://www.youtube-nocookie.com/embed/${yt[1]}`;
@@ -130,7 +131,7 @@ document.querySelectorAll('[data-cat]').forEach(caja => {
   dibujarCon(caja, PROYECTOS[caja.dataset.cat], +caja.dataset.max || Infinity);
 });
 
-/* ====== Menú desplegable en celular ====== */
+/* Menú desplegable en cel */
 const menu = $('#menu');
 function abrirMenu(si){
   menu.setAttribute('aria-expanded', si);
@@ -142,7 +143,7 @@ addEventListener('keydown', e => {if(e.key==='Escape') abrirMenu(false);});
 addEventListener('click', e => {if(!e.target.closest('nav')) abrirMenu(false);});
 
 if($('#particulas')){
-/* ====== Portada de partículas (reacciona al cursor y al micrófono) ====== */
+/*  Portada de partículas (reacciona al cursor y al micrófono) */
 const lienzo = $('#particulas'), ctx = lienzo.getContext('2d');
 const titulo = new Image();
 let puntos = [], mouse = {x:-999,y:-999}, analizador, datos, audio, flujo;
@@ -213,12 +214,12 @@ function sacudida(e){
 }
 $('#agitar').onclick = async () => {
   const b=$('#agitar');
-  if(sacudiendo){removeEventListener('devicemotion',sacudida); sacudiendo=false; b.setAttribute('aria-pressed',false); b.textContent='📳 Agitar para revolver'; return;}
+  if(sacudiendo){removeEventListener('devicemotion',sacudida); sacudiendo=false; b.setAttribute('aria-pressed',false); b.textContent='Agitar para dispersar'; return;}
   try{
     if(!window.DeviceMotionEvent) throw 0;
     if(DeviceMotionEvent.requestPermission && await DeviceMotionEvent.requestPermission()!=='granted') throw 0;
     addEventListener('devicemotion',sacudida); sacudiendo=true;
-    b.setAttribute('aria-pressed',true); b.textContent='¡Agita tu cel!';
+    b.setAttribute('aria-pressed',true); b.textContent='Agita, toca para apagar';
   }catch{ b.textContent='Tu equipo no lo permitió'; }
 };
 titulo.onload = () => {armar(); animar(); addEventListener('resize', ()=>{if(lienzo.width!==Math.round(lienzo.clientWidth*Math.min(devicePixelRatio,2))) armar();});};
@@ -226,18 +227,18 @@ titulo.src = (!window.IMGS && window.PORTADA) || src('t-portada');
 
 $('#mic').onclick = async () => {
   const b = $('#mic');
-  if(flujo){flujo.getTracks().forEach(t=>t.stop()); audio.close(); flujo=analizador=null; b.setAttribute('aria-pressed',false); b.textContent='🎤 Que escuchen mi voz'; return;}
+  if(flujo){flujo.getTracks().forEach(t=>t.stop()); audio.close(); flujo=analizador=null; b.setAttribute('aria-pressed',false); b.textContent='Activa microfono y dispersa el texto'; return;}
   try{
     flujo = await navigator.mediaDevices.getUserMedia({audio:true});
     audio = new AudioContext(); analizador = audio.createAnalyser(); datos = new Uint8Array(analizador.fftSize);
     audio.createMediaStreamSource(flujo).connect(analizador);
-    b.setAttribute('aria-pressed',true); b.textContent='Escuchando… toca para apagar';
+    b.setAttribute('aria-pressed',true); b.textContent='Escuchando, toca para apagar';
   }catch{ b.textContent='No se pudo usar el micrófono'; }
 };
 
 }
 
-/* ====== Rayar la página ====== */
+/*  Rayar la página  */
 const trazos = $('#trazos'), t = trazos.getContext('2d');
 let color = HEX.rojo, ultimo = null;
 function medir(){trazos.width=innerWidth; trazos.height=innerHeight;}
@@ -263,7 +264,7 @@ trazos.onpointermove = e => {
   t.beginPath(); t.moveTo(...ultimo); ultimo=[e.clientX,e.clientY]; t.lineTo(...ultimo); t.stroke();
 };
 
-/* ====== En celular las tarjetas se animan al quedar al centro ====== */
+/*  En celular las tarjetas se animan al quedar al centro */
 if(matchMedia('(hover: none)').matches){
   const ver = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('activa', e.isIntersecting)), {threshold:.9});
   document.querySelectorAll('.marco').forEach(m => ver.observe(m));
