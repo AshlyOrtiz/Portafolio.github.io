@@ -227,7 +227,7 @@ titulo.src = (!window.IMGS && window.PORTADA) || src('t-portada');
 
 $('#mic').onclick = async () => {
   const b = $('#mic');
-  if(flujo){flujo.getTracks().forEach(t=>t.stop()); audio.close(); flujo=analizador=null; b.setAttribute('aria-pressed',false); b.textContent='Activa microfono y dispersa el texto'; return;}
+  if(flujo){flujo.getTracks().forEach(t=>t.stop()); audio.close(); flujo=analizador=null; b.setAttribute('aria-pressed',false); b.textContent='Activa el micrófono y dispersa el texto'; return;}
   try{
     flujo = await navigator.mediaDevices.getUserMedia({audio:true});
     audio = new AudioContext(); analizador = audio.createAnalyser(); datos = new Uint8Array(analizador.fftSize);
